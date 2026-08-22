@@ -1,0 +1,16 @@
+{
+  "us-east-1": {
+    "description": "US East (N. Virginia) Data Center",
+    "region": "us-east-1",
+    "timezone": "EST",
+    "status": "Active",
+    "metadata": {}
+  },
+  "us-west-2": {
+    "description": "US West (Oregon) Data Center",
+    "region": "us-west-2",
+    "timezone": "PST",
+    "status": "Active",
+    "metadata": {}
+  }
+}

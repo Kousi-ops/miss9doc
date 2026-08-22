@@ -1,0 +1,23 @@
+{
+  "production": {
+    "description": "Production environment for core services",
+    "cloud_provider": "AWS",
+    "region": "us-east-1",
+    "status": "Active",
+    "metadata": {}
+  },
+  "staging": {
+    "description": "Staging environment for testing releases",
+    "cloud_provider": "AWS",
+    "region": "us-east-1",
+    "status": "Active",
+    "metadata": {}
+  },
+  "development": {
+    "description": "Development environment for active coding",
+    "cloud_provider": "AWS",
+    "region": "us-west-2",
+    "status": "Active",
+    "metadata": {}
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "Parking Transaction": {
+    "description": "Processing of parking payment transactions",
+    "steps": ["Initiate Payment", "Authorize Card", "Complete Payment"],
+    "critical_path": ["Authorize Card", "Complete Payment"],
+    "owner": "Transit Operations",
+    "business_service": "Payment Service",
+    "metadata": {}
+  },
+  "Location Services": {
+    "description": "Tracking and finding of parking locations",
+    "steps": ["Retrieve GPS Coordinates", "Fetch Available Spots", "Render Map"],
+    "critical_path": ["Retrieve GPS Coordinates", "Fetch Available Spots"],
+    "owner": "Transit Operations",
+    "business_service": "Mapping Service",
+    "metadata": {}
+  },
+  "Reservation": {
+    "description": "Reserving a parking space",
+    "steps": ["Select Spot", "Set Duration", "Confirm Booking"],
+    "critical_path": ["Select Spot", "Confirm Booking"],
+    "owner": "Transit Operations",
+    "business_service": "Reservation Service",
+    "metadata": {}
+  },
+  "Authentication": {
+    "description": "User login and authentication",
+    "steps": ["Enter Credentials", "Verify Identity", "Generate Token"],
+    "critical_path": ["Verify Identity"],
+    "owner": "Security Team",
+    "business_service": "Auth Service",
+    "metadata": {}
+  }
+}

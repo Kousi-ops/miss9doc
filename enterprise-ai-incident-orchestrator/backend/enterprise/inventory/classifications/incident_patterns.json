@@ -1,0 +1,48 @@
+{
+    "patterns": [
+        {
+            "keywords": [
+                "payment",
+                "transaction",
+                "card",
+                "checkout"
+            ],
+            "business_service": "Parking Transaction",
+            "incident_type": "Payment Failure",
+            "severity": "P1",
+            "strategy": "Transaction Workflow"
+        },
+        {
+            "keywords": [
+                "location refresh",
+                "refresh",
+                "sync"
+            ],
+            "business_service": "Location Services",
+            "incident_type": "Synchronization Failure",
+            "severity": "P2",
+            "strategy": "Location Refresh Workflow"
+        },
+        {
+            "keywords": [
+                "reservation",
+                "booking"
+            ],
+            "business_service": "Reservation",
+            "incident_type": "Reservation Failure",
+            "severity": "P1",
+            "strategy": "Reservation Workflow"
+        },
+        {
+            "keywords": [
+                "login",
+                "signin",
+                "authentication"
+            ],
+            "business_service": "Authentication",
+            "incident_type": "Authentication Failure",
+            "severity": "P1",
+            "strategy": "Authentication Workflow"
+        }
+    ]
+}

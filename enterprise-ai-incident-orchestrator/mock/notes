@@ -1,0 +1,34 @@
+EAIOF
+
+Enterprise AI Operations Framework
+
+A reusable framework for enterprise incident investigation, orchestration and resolution using Decision Agents, Business Agents and System Agents.
+
+Then show this picture.
+
+                    EAIOF
+
+               Decision Engine
+                      │
+                      ▼
+          Investigation Planner
+                      │
+        ┌─────────────┴─────────────┐
+        ▼                           ▼
+ Business Agents              System Agents
+        │                           │
+        └─────────────┬─────────────┘
+                      ▼
+              Evidence Collection
+                      ▼
+               Correlation Engine
+                      ▼
+                 RCA Engine
+                      ▼
+           Recommendation Engine
+                      ▼
+          Collaboration Engine
+                      ▼
+             Resolution Engine
+
+That is a framework architecture, not a project diagram.

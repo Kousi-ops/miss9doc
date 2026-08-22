@@ -1,0 +1,9 @@
+{
+  "MySpot": {
+    "owner": "Transit Operations",
+    "environments": ["production", "staging", "development"],
+    "cloudwatch_groups": ["/aws/ecs/myspot-prod", "/aws/ecs/myspot-staging"],
+    "databases": ["myspot-db-prod", "myspot-db-staging"],
+    "business_flows": ["Parking Transaction", "Location Services"]
+  }
+}

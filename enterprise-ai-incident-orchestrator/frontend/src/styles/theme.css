@@ -1,0 +1,54 @@
+:root {
+  /* Standardized Orange Accent */
+  --primary: #F97316;
+  --primary-hover: #EA580C;
+  --primary-light: rgba(254, 215, 170, 0.15); /* #FED7AA tinted background */
+  --primary-glow: rgba(249, 115, 22, 0.25);
+
+  /* Dark Background */
+  --background: #0D0D12;
+  --surface: #13131A;
+
+  /* Glassmorphism */
+  --glass-bg: rgba(20, 20, 25, 0.72);
+  --glass-border: rgba(255, 255, 255, 0.06);
+  --glass-blur: blur(20px);
+  --glass-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+
+  /* Curated High-Contrast Text Hierarchy */
+  --text:           #F2F2FA; /* Primary value: Bright white */
+  --text-secondary: #B8B8D0; /* Secondary text: Soft white */
+  --text-muted:     #8080A0; /* Muted label: Cool gray */
+  --text-deep:      #5A5A72; /* Disabled: Dark gray */
+
+  /* Complementary Status Pairings */
+  --success: #22C55E;        /* Emerald Green */
+  --success-hover: #16A34A;  /* Emerald confidence gauge fill */
+  --success-light: #86EFAC;  /* Emerald light green accent */
+  --success-glow: rgba(34, 197, 94, 0.2);
+
+  --warning: #F59E0B;        /* Amber Gold */
+  --warning-hover: #D97706;  /* Darker amber for hover */
+  --warning-glow: rgba(245, 158, 11, 0.2);
+
+  --danger: #EF4444;         /* Coral Red */
+  --danger-hover: #DC2626;   /* Darker Coral Red */
+  --danger-glow: rgba(239, 68, 68, 0.2);
+
+  --info: #3B82F6;           /* Electric Blue - System agents */
+  --info-secondary: #60A5FA; /* Thinking panel & secondary */
+  --info-muted: #93C5FD;     /* Muted labels */
+  --info-glow: rgba(59, 130, 246, 0.2);
+
+  --ai-purple: #8B5CF6;
+  --ai-purple-light: #A78BFA;
+  --ai-purple-bg: #DDD6FE;
+
+  /* Layout */
+  --sidebar-width: 280px;
+  --sidebar-collapsed-width: 80px;
+  --topbar-height: 64px;
+  --radius: 16px;
+  --radius-sm: 10px;
+}
+

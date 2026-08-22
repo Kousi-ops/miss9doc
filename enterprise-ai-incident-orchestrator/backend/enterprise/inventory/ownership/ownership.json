@@ -1,0 +1,27 @@
+{
+  "MySpot": {
+    "owner": "Transit Operations",
+    "slack_channel": "#transit-ops",
+    "oncall_engineer": "Alice Manager"
+  },
+  "Parking Transaction": {
+    "owner": "Transit Operations",
+    "slack_channel": "#transit-ops",
+    "oncall_engineer": "Alice Manager"
+  },
+  "Location Services": {
+    "owner": "Transit Operations",
+    "slack_channel": "#transit-ops",
+    "oncall_engineer": "Alice Manager"
+  },
+  "Reservation": {
+    "owner": "Transit Operations",
+    "slack_channel": "#transit-ops",
+    "oncall_engineer": "Alice Manager"
+  },
+  "Authentication": {
+    "owner": "Security Team",
+    "slack_channel": "#security-alerts",
+    "oncall_engineer": "Bob SecOps"
+  }
+}

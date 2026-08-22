@@ -1,0 +1,58 @@
+# Python Bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipydb_cache/
+.ipynb_checkpoints/
+
+# Environments and Virtualenvs
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+venv/
+.venv/
+env/
+ENV/
+bin/
+lib/
+include/
+
+# Node.js / Frontend dependencies & builds
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+dist/
+build/
+.next/
+out/
+.docusaurus/
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# Logs and screenshots
+logs/
+*.log
+mock/screenshots/*.png
+mock/screenshots/*.jpg
+backend/automation/screenshots/*.png
+backend/automation/screenshots/*.jpg

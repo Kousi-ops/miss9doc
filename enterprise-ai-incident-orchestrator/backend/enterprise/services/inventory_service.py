@@ -1,0 +1,1 @@
+from backend.services.inventory_service import InventoryService, inventory_service
